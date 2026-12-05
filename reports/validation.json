@@ -1,0 +1,17 @@
+{
+  "validation_rows": 980,
+  "train_rows": 3905,
+  "split_date": "2026-07-15",
+  "model_mae_return": 0.026151449236001108,
+  "model_rmse_return": 0.03692743207892091,
+  "price_only_mae_return": 0.026151449236001108,
+  "sentiment_mae_lift_vs_price_only": 0.0,
+  "baseline_mae_return": 0.02600416551255242,
+  "directional_accuracy": 0.45102040816326533,
+  "price_only_directional_accuracy": 0.45102040816326533,
+  "validation_social_rows": 6,
+  "validation_news_rows": 12,
+  "validation_sentiment_rows": 17,
+  "selected_model": "Persistence baseline",
+  "selection_reason": "Ridge was not selected because it did not beat persistence; sentiment features did not improve on price-only Ridge; the holdout has fewer than 30 rows with sentiment observations."
+}

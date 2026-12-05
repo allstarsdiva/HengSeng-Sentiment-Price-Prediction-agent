@@ -12,7 +12,7 @@ This project collects public investor discussions and recent news for five Hong 
    pip install -r requirements.txt
    ```
 
-2. For offline use with the current cached files, API keys are not needed. The dashboard reads the local credentials only to show whether they are configured; it never calls a provider or triggers a paid refresh. To collect fresh data, copy `.env.example` to `.env` and set the required keys. Never commit `.env`, raw data, or processed post/news text; `.gitignore` excludes them.
+2. The repository includes the generated reports but excludes API credentials and post/news source text. For a local run, copy `.env.example` to `.env` and add credentials only if you intend to fetch data. The dashboard reads local credential presence but never calls a provider. Never commit `.env`, raw data, or processed post/news text; `.gitignore` excludes them.
 
 3. Run the pipeline:
 
@@ -20,7 +20,7 @@ This project collects public investor discussions and recent news for five Hong 
    python run_pipeline.py --offline
    ```
 
-   `--offline` requires cached prices and news and refuses to fetch anything if either is missing. Use it for a no-spend run.
+   `--offline` requires cached `data/processed/prices.csv` and `data/raw/news/exa_news.json`; it refuses to fetch if either is missing. These caches are excluded from GitHub. Use it with local cache files for a no-spend run.
 
 4. Open the report or dashboard:
 

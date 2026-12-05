@@ -1,0 +1,11 @@
+# Pipeline and dashboard runtime dependencies
+apify-client
+exa-py
+python-dotenv
+requests
+pandas
+numpy
+yfinance
+scikit-learn
+plotly
+streamlit

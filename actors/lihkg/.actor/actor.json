@@ -1,0 +1,10 @@
+{
+    "actorSpecification":  1,
+    "name":  "lihkg-social-scraper",
+    "title":  "LIHKG Social Media Scraper",
+    "description":  "Collects recent HKEX-related posts from the LIHKG Finance forum.",
+    "version":  "0.1",
+    "buildTag":  "latest",
+    "inputSchema":  "./input_schema.json",
+    "dockerfile":  "../Dockerfile"
+}

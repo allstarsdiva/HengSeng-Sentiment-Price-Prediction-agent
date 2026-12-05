@@ -1,0 +1,26 @@
+{
+    "title":  "LIHKG Scraper Input",
+    "type":  "object",
+    "schemaVersion":  1,
+    "properties":  {
+                       "daysBack":  {
+                                        "title":  "Days Back",
+                                        "type":  "integer",
+                                        "description":  "Number of previous days to collect posts for.",
+                                        "default":  10,
+                                        "minimum":  1,
+                                        "maximum":  10
+                                    },
+                       "maxThreads":  {
+                                          "title":  "Maximum Threads",
+                                          "type":  "integer",
+                                          "description":  "Maximum number of LIHKG Finance threads to inspect.",
+                                          "default":  60,
+                                          "minimum":  1,
+                                          "maximum":  60
+                                      }
+                   },
+    "required":  [
+
+                 ]
+}

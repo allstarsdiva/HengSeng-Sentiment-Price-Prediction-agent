@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+
+data/raw/
+data/processed/social_posts.csv
+data/processed/news_scored.json
+submission/*.zip

@@ -1,0 +1,11 @@
+exchange,ticker,asset_name,as_of,current_price,predicted_next_price,predicted_return_pct,sentiment_score,social_sentiment_score,news_sentiment_score,direction,position,social_mentions,social_sources,social_source_count,news_mentions,support_20d,resistance_20d,model_status
+KRX,000660.KS,SK Hynix,2026-12-04,1253000.0,1253000.0,0.0,0.1812,-0.0599,0.4222,Positive,Long,124,Naver Finance,1,3,1007493.7927,1431000.0,Persistence baseline
+KRX,005930.KS,Samsung Electronics,2026-12-04,188800.0,188800.0,0.0,0.2253,0.0173,0.4333,Positive,Long,107,Naver Finance,1,3,169000.0,216000.0,Persistence baseline
+HKEX,9988.HK,Alibaba Group,2026-12-04,83.75,83.75,0.0,0.3884,0.0435,0.7333,Positive,Long,33,LIHKG,1,3,79.5,108.1,Persistence baseline
+HKEX,1211.HK,BYD Company,2026-12-04,54.75,54.75,0.0,0.1672,0.2067,0.1278,Positive,Long,28,LIHKG,1,3,53.8,75.45,Persistence baseline
+KRX,035420.KS,NAVER Corporation,2026-12-04,162200.0,162200.0,0.0,0.3307,-0.0052,0.6667,Positive,Long,24,"Naver Finance, Telegram",2,3,144900.0,197900.0,Persistence baseline
+KRX,373220.KS,LG Energy Solution,2026-12-04,310500.0,310500.0,0.0,0.151,-0.0314,0.3333,Positive,Long,20,Naver Finance,1,3,286000.0,337000.0,Persistence baseline
+KRX,005380.KS,Hyundai Motor,2026-12-04,269500.0,269500.0,0.0,0.0722,0.0888,0.0556,Neutral,Neutral,20,Naver Finance,1,3,238178.5677,296000.0,Persistence baseline
+HKEX,1810.HK,Xiaomi Corporation,2026-12-04,24.02,24.02,0.0,-0.2848,-0.4585,-0.1111,Negative,Short,3,LIHKG,1,3,23.72,31.06,Persistence baseline
+HKEX,0700.HK,Tencent Holdings,2026-12-04,334.4,334.4,0.0,0.8572,1.0,0.7143,Positive,Long,1,LIHKG,1,3,333.0,428.4,Persistence baseline
+HKEX,3690.HK,Meituan,2026-12-04,63.95,63.95,0.0,0.4333,0.0,0.8667,Positive,Long,1,LIHKG,1,3,61.05,81.9,Persistence baseline
